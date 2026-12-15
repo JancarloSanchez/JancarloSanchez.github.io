@@ -22,16 +22,9 @@
 			.entry ul li { padding-left: 0.25em; margin-bottom: 0.35em; }
 			.skills p { margin-bottom: 0.6em; }
 			.skills strong { color: #ffffff; }
-			/* Featured project spans the full width; the cards after it keep their two-column spacing */
+			/* Featured projects span the full width. Keep an even number of featured cards at the top
+			   so the template's two-column spacing for the cards below still lines up. */
 			.features article.featured { width: 100%; margin-right: 0; }
-			.features .featured ~ article:nth-child(2n + 1) { margin-right: 0; }
-			.features .featured ~ article:nth-child(2n) { margin-right: 3em; }
-			@media screen and (max-width: 980px) {
-				.features .featured ~ article:nth-child(2n) { margin-right: 2em; }
-			}
-			@media screen and (max-width: 736px) {
-				.features .featured ~ article:nth-child(2n) { margin-right: 1.75em; }
-			}
 
 			/* Second photo in a section */
 			.wrapper.spotlight.two-photos .image { flex: 0 0 18em; width: 18em; }
@@ -178,15 +171,20 @@
 											<h3 class="major">Balanced Homodyne Detection Platform</h3>
 											<p>At Caltech's 40m prototype interferometer, I led the assembly and installation of the Balanced Homodyne Detection platform: building the optical breadboard in the cleanroom, then installing it inside the vacuum chamber while coordinating the vacuum system work.</p>
 										</article>
-										<article>
-											<span class="image"><img src="pic04.jpg" alt="Viewport optic proof-testing cap" /></span>
-											<h3 class="major">Viewport Proof-Testing Cap</h3>
-											<p>A test cap for proof-testing and inspecting vacuum viewports with a 5.78" viewing aperture, supporting viewport inspections at LIGO Livingston.</p>
+										<article class="featured">
+											<span class="image"><img src="cleanroom.jpg" alt="SolidWorks model of a softwall cleanroom in the lab layout, the aluminum frame during assembly, and the finished cleanroom with strip curtains" /></span>
+											<h3 class="major">Cleanroom Design, Procurement &amp; Assembly</h3>
+											<p>I designed softwall cleanrooms in SolidWorks, modeling each one within the lab's layout so it fit around the existing equipment. Then I sourced and procured the parts, built the aluminum frames, and hung the strip curtains to finish them in the lab.</p>
 										</article>
 										<article>
-											<span class="image"><img src="pic05.jpg" alt="Vacuum chamber for a Fabry–Perot cavity experiment" /></span>
-											<h3 class="major">Fabry–Perot Cavity Vacuum Chamber</h3>
-											<p>Designed and assembled the vacuum system for a high-finesse Fabry–Perot cavity, then cleaned the optics with First Contact and helped lock the cavity.</p>
+											<span class="image"><img src="pic04.jpg" alt="Viewport proof-testing cap" /></span>
+											<h3 class="major">Viewport Leak Checks &amp; Inspection</h3>
+											<p>Leak-check, inspect, and document vacuum viewports: helium leak testing, checking the viewing aperture and sealing surfaces for scratches, digs, and bubbles, and writing up inspection reports. I also designed a proof-testing cap for viewports with a 5.78" viewing aperture.</p>
+										</article>
+										<article>
+											<span class="image"><img src="bakeout.jpg" alt="Machined breadboard in a parts washer, heater tape taped across a vacuum chamber lid, and a foil-wrapped chamber baking under vacuum" /></span>
+											<h3 class="major">UHV Cleaning &amp; Chamber Bakeouts</h3>
+											<p>Prepare hardware for ultra-high vacuum: washing machined parts with Liquinox in a parts washer to strip machining hydrocarbons, then laying heater tape, wrapping chambers in foil, and baking them under vacuum to drive off water and hydrocarbons and reduce outgassing.</p>
 										</article>
 										<article>
 											<span class="image"><img src="blf.jpg" alt="SolidWorks model of the Blue Laser Fusion experiment next to the finished setup in the lab" /></span>
@@ -194,9 +192,9 @@
 											<p>Designed this optical-table vacuum experiment in SolidWorks for the Blue Laser Fusion collaboration, then built it in the lab.</p>
 										</article>
 										<article>
-											<span class="image"><img src="cleanroom.jpg" alt="SolidWorks model of the cleanroom next to the finished cleanroom in the lab" /></span>
-											<h3 class="major">Cleanroom Design &amp; Build</h3>
-											<p>Designed a softwall cleanroom enclosure in SolidWorks, modeled within the lab layout, then assembled it myself in the lab.</p>
+											<span class="image"><img src="pic05.jpg" alt="Vacuum chamber for a Fabry–Perot cavity experiment" /></span>
+											<h3 class="major">Fabry–Perot Cavity Vacuum Chamber</h3>
+											<p>Designed and assembled the vacuum system for a high-finesse Fabry–Perot cavity, then cleaned the optics with First Contact and helped lock the cavity.</p>
 										</article>
 									</section>
 								</div>
