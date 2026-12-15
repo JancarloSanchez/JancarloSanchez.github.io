@@ -9,7 +9,7 @@
 		<title>Jancarlo Sanchez</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Jancarlo Sanchez: about, experience, work and contact." />
+		<meta name="description" content="Jancarlo Sanchez, vacuum and experimental systems engineer at LIGO Livingston Observatory. Experience, projects and contact." />
 		<link rel="stylesheet" href="main.css" />
 		<noscript><link rel="stylesheet" href="noscript.css" /></noscript>
 		<style>
@@ -17,6 +17,11 @@
 			.entry { margin-bottom: 2em; }
 			.entry h3 { margin-bottom: 0.25em; }
 			.entry .meta { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.15em; opacity: 0.7; margin-bottom: 0.5em; }
+			.entry .role { font-weight: 600; margin-bottom: 0.4em; }
+			.entry ul { margin: 0 0 0.5em 0; }
+			.entry ul li { padding-left: 0.25em; margin-bottom: 0.35em; }
+			.skills p { margin-bottom: 0.6em; }
+			.skills strong { color: #ffffff; }
 
 			/* Second photo in a section */
 			.wrapper.spotlight.two-photos .image { flex: 0 0 18em; width: 18em; }
@@ -68,7 +73,7 @@
 							<div class="logo"><span class="icon initials">JS</span></div>
 							<h2>Jancarlo Sanchez</h2>
 							<!-- EDIT: your title or profession -->
-							<p>Vacuum Engineer at LIGO Livingston Observatory</p>
+							<p>Vacuum &amp; Experimental Systems Engineer at LIGO Livingston Observatory</p>
 						</div>
 					</section>
 
@@ -79,12 +84,11 @@
 							<section id="about" class="wrapper spotlight style1 two-photos">
 								<div class="inner">
 									<!-- EDIT: to use your own photo, upload it to GitHub named pic01.jpg -->
-									<span class="image"><img src="pic01.jpg" alt="" /></span>
+									<span class="image"><img src="pic01.jpg" alt="Portrait of Jancarlo Sanchez" /></span>
 									<div class="content">
 										<h2 class="major">About</h2>
-										<!-- EDIT: introduce yourself -->
-										<p>Welcome to my personal website! I was born in Bellflower, California and raised in Houston, Texas. After graduation from Sam Houston State University with a B.S. in Physics and Mathematics, I became a Diesel Technician for a year. This is where I developed my practical skills of troubleshooting basic mechanical and electrical systems.  
-											I then moved forward with a Research Technician position at Caltech for Rana Adhikari's research group. I enjoyed working on several laboratory experiments including the 40m Michelson Interferometer and collaborations with Blue Laser Fusion. I am currently a vacuum Engineer at the LIGO Livingston Observatory operated by Caltech and MIT.</p>
+										<p>I'm a vacuum and experimental systems engineer at the LIGO Livingston Observatory, where I help maintain the world's second-largest ultra-high-vacuum system. I was born in Bellflower, California, raised in Houston, Texas, and earned a B.S. in Physics and Mathematics from Sam Houston State University.</p>
+										<p>My path into hardware started at a Houston diesel shop, diagnosing electrical faults and rebuilding engine control modules. From there I spent three years in Prof. Rana Adhikari's group at Caltech's LIGO Lab, running the 40m prototype interferometer, building vacuum systems for R&amp;D experiments, and collaborating with Blue Laser Fusion. I like solving hardware puzzles methodically and working side by side with scientists and engineers.</p>
 										<a href="#footer" class="special">Get in touch</a>
 									</div>
 									<!-- Second photo: upload it named about2.jpg -->
@@ -95,23 +99,40 @@
 						<!-- Experience -->
 							<section id="experience" class="wrapper alt spotlight style2 two-photos">
 								<div class="inner">
-									<span class="image"><img src="pic02.jpg" alt="" /></span>
+									<span class="image"><img src="pic02.jpg" alt="Jancarlo Sanchez at work in the lab" /></span>
 									<div class="content">
 										<h2 class="major">Experience</h2>
-										<!-- EDIT: copy a <div class="entry"> block to add more jobs -->
 										<div class="entry">
-											<h3>Vacuum Engineer</h3>
-											<p class="meta">LIGO Livingston Observatory, Livingston, LA | 2025 – Present</p>
-											<p>One or two sentences on what I did and what you achieved. </p>
+											<h3>Vacuum Equipment Engineer</h3>
+											<p class="meta">LIGO Livingston Observatory, Caltech | Livingston, LA | May 2025 – Present</p>
+											<ul>
+												<li>Maintain, protect, and modify the world's second-largest ultra-high-vacuum system: pumps, gauges, residual gas analyzers, air compressor systems, and large-diameter gate valves.</li>
+												<li>Track down vacuum leaks in large UHV volumes using helium leak testing, RGAs, and rate-of-rise tests.</li>
+												<li>Inspect optical viewports for scratches, digs, and bubbles, and document the results in inspection reports.</li>
+												<li>Work with LIGO system groups on facility upgrades and advise research groups on vacuum design and handling sensitive equipment.</li>
+											</ul>
 										</div>
 										<div class="entry">
-											<h3>Research Technician</h3>
-											<p class="meta">LIGO at Caltech, Pasadena, CA | 2022 – 2025</p>
-											<p>What I was responsible for and proud of from this role.</p>
+											<h3>Lead Laboratory Technician &amp; Manager</h3>
+											<p class="meta">Caltech LIGO Lab | Pasadena, CA | Apr 2022 – May 2025</p>
+											<ul>
+												<li>Led assembly and installation of the Balanced Homodyne Detection platform in the 40m Laboratory, coordinating vacuum operations and managing lab procurement and inventory.</li>
+												<li>Built the vacuum system and cleaned optics for a high-finesse Fabry–Perot cavity experiment, helping lock the cavity to measure its highest achievable finesse.</li>
+												<li>Operated and maintained the 40m prototype interferometer; designed, fabricated, and assembled vacuum chambers for UHV R&amp;D experiments.</li>
+												<li>Supported squeezed-light and cryogenic cooling experiments, and wrote Python tools (NumPy, SciPy, pandas) to analyze RGA, seismometer, and photodiode data.</li>
+												<li>Wrote lab SOPs and served as floor warden for fire, laser-hazard, and cleanroom inspections.</li>
+											</ul>
+										</div>
+										<div class="entry">
+											<h3>Lead Electrician &amp; Logistics</h3>
+											<p class="meta">ECM Diesel | Houston, TX | May 2021 – Apr 2022</p>
+											<ul>
+												<li>Diagnosed and repaired complex diesel-engine electrical faults, including disassembling, adapting, and reassembling electronic control modules for each truck model.</li>
+											</ul>
 										</div>
 									</div>
 									<!-- Second photo: upload it named exp2.jpg -->
-									<span class="image extra"><img src="exp2.jpg" alt=" Thulium fiber pre-amplifier for amplifying the 2050 nm diode laser" /></span>
+									<span class="image extra"><img src="exp2.jpg" alt="Thulium fiber pre-amplifier for amplifying a 2050 nm diode laser" /></span>
 								</div>
 							</section>
 
@@ -122,12 +143,16 @@
 									<div class="content">
 										<h2 class="major">Education &amp; Skills</h2>
 										<div class="entry">
-											<h3>Degree or certification</h3>
-											<p class="meta">School name | Year</p>
-											<p>Any honors, relevant coursework, or activities worth mentioning.</p>
+											<h3>B.S. in Physics and Mathematics</h3>
+											<p class="meta">Sam Houston State University | Huntsville, TX | May 2021</p>
 										</div>
-										<!-- EDIT: list your key skills -->
-										<p><strong>Skills:</strong> Skill one, skill two, skill three, skill four, skill five.</p>
+										<div class="skills">
+											<p><strong>Vacuum systems:</strong> UHV systems, RGAs (Pfeiffer and SRS), ion and turbo pumps, helium leak detection, viewport inspection</p>
+											<p><strong>Optics &amp; lasers:</strong> Beam alignment, mode matching, PDH locking, Faraday isolators, photodiodes, beam profilers</p>
+											<p><strong>Electronics &amp; controls:</strong> Moku, oscilloscopes, signal analyzers and generators, PID feedback, wiring schematics</p>
+											<p><strong>Design &amp; software:</strong> SolidWorks, Python (NumPy, SciPy, pandas), Microsoft 365</p>
+											<p><strong>Lab &amp; safety:</strong> Cleanroom protocols, First Contact optics cleaning, laser safety trained, OSHA 10, crane and forklift operation</p>
+										</div>
 									</div>
 								</div>
 							</section>
@@ -136,28 +161,27 @@
 							<section id="work" class="wrapper alt style1">
 								<div class="inner">
 									<h2 class="major">Work</h2>
-									<p>A few projects. Two or three strong projects beat ten weak ones.</p>
-									<!-- EDIT: one <article> per project; delete any you don't need -->
+									<p>Hardware I've designed and built, from the CAD model to a working setup in the lab.</p>
 									<section class="features">
 										<article>
-											<span class="image"><img src="pic04.jpg" alt="" /></span>
-											<h3 class="major">Viewport Optic Proof Testing Cap</h3>
-											<p> Design for Tests and Inspections on Viewports with 5.78" Viewing aperture. </p>
+											<span class="image"><img src="pic04.jpg" alt="Viewport optic proof-testing cap" /></span>
+											<h3 class="major">Viewport Proof-Testing Cap</h3>
+											<p>A test cap for proof-testing and inspecting vacuum viewports with a 5.78" viewing aperture, supporting viewport inspections at LIGO Livingston.</p>
 										</article>
 										<article>
-											<span class="image"><img src="pic05.jpg" alt="" /></span>
-											<h3 class="major">Vacuum Chamber Design</h3>
-											<p> Vacuum Chamber Design for a Fabry-Perot Cavity. </p>
+											<span class="image"><img src="pic05.jpg" alt="Vacuum chamber for a Fabry–Perot cavity experiment" /></span>
+											<h3 class="major">Fabry–Perot Cavity Vacuum Chamber</h3>
+											<p>Designed and assembled the vacuum system for a high-finesse Fabry–Perot cavity, then cleaned the optics with First Contact and helped lock the cavity.</p>
 										</article>
 										<article>
-											<span class="image"><img src="blf.jpg" alt="SolidWorks model of the cleanroom for Blue Laser Fusion. " /></span>
-											<h3 class="major">Cleanroom Design &amp Build</h3>
-											<p>This is a Vacuum Chamber Design for a Fabry-Perot Cavity. </p>
+											<span class="image"><img src="blf.jpg" alt="SolidWorks model of the Blue Laser Fusion experiment next to the finished setup in the lab" /></span>
+											<h3 class="major">Blue Laser Fusion Experiment</h3>
+											<p>Designed this optical-table vacuum experiment in SolidWorks for the Blue Laser Fusion collaboration, then built it in the lab.</p>
 										</article>
 										<article>
-											<span class="image"><img src="pic04.jpg" alt="SolidWorks model of the cleanroom next to the finished cleanroom in the lab" /></span>
+											<span class="image"><img src="cleanroom.jpg" alt="SolidWorks model of the cleanroom next to the finished cleanroom in the lab" /></span>
 											<h3 class="major">Cleanroom Design &amp; Build</h3>
-											<p> Cleanroom Design in Solidworks and Product Assembly. </p>
+											<p>Designed a softwall cleanroom enclosure in SolidWorks, modeled within the lab layout, then assembled it myself in the lab.</p>
 										</article>
 									</section>
 								</div>
@@ -169,7 +193,7 @@
 					<section id="footer">
 						<div class="inner">
 							<h2 class="major">Get in touch</h2>
-							<p>The best way to reach me is by email. I usually reply within a day or two.</p>
+							<p>I'm always glad to talk about vacuum systems, optics, and experimental physics hardware. Email is the best way to reach me, and I usually reply within a day or two.</p>
 							<!-- Email is filled in by the script at the bottom, so spam bots can't read it -->
 							<ul class="actions">
 								<li><a href="#" class="button primary js-email">Email me</a></li>
