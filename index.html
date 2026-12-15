@@ -22,6 +22,16 @@
 			.entry ul li { padding-left: 0.25em; margin-bottom: 0.35em; }
 			.skills p { margin-bottom: 0.6em; }
 			.skills strong { color: #ffffff; }
+			/* Featured project spans the full width; the cards after it keep their two-column spacing */
+			.features article.featured { width: 100%; margin-right: 0; }
+			.features .featured ~ article:nth-child(2n + 1) { margin-right: 0; }
+			.features .featured ~ article:nth-child(2n) { margin-right: 3em; }
+			@media screen and (max-width: 980px) {
+				.features .featured ~ article:nth-child(2n) { margin-right: 2em; }
+			}
+			@media screen and (max-width: 736px) {
+				.features .featured ~ article:nth-child(2n) { margin-right: 1.75em; }
+			}
 
 			/* Second photo in a section */
 			.wrapper.spotlight.two-photos .image { flex: 0 0 18em; width: 18em; }
@@ -163,6 +173,11 @@
 									<h2 class="major">Work</h2>
 									<p>Hardware I've designed and built, from the CAD model to a working setup in the lab.</p>
 									<section class="features">
+										<article class="featured">
+											<span class="image"><img src="bhd.jpg" alt="SolidWorks layout of the Balanced Homodyne Detection platform, the platform being assembled in the cleanroom, and the finished platform installed in the vacuum chamber" /></span>
+											<h3 class="major">Balanced Homodyne Detection Platform</h3>
+											<p>At Caltech's 40m prototype interferometer, I led the assembly and installation of the Balanced Homodyne Detection platform: building the optical breadboard in the cleanroom, then installing it inside the vacuum chamber while coordinating the vacuum system work.</p>
+										</article>
 										<article>
 											<span class="image"><img src="pic04.jpg" alt="Viewport optic proof-testing cap" /></span>
 											<h3 class="major">Viewport Proof-Testing Cap</h3>
